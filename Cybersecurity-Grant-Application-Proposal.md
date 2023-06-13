@@ -10,6 +10,8 @@ This proposal recommends a middle-ground approach—extending the concept of Zer
 
 Cyber Defenders could regularly import the shared AI model to adjust risk detection and posture setting, which would be controllable via a chat query interface.
 
+
+
 # Grant Funding Application:
 The grant funding will be allocated towards developing an Apache-licensed, open-source Proof of Concept (PoC) to showcase the salient features of this approach. The project encompasses:
 
