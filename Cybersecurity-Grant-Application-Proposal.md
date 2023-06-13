@@ -15,13 +15,14 @@ Cyber Defenders could regularly import the shared AI model to adjust risk detect
 # Grant Funding Application:
 The grant funding will be allocated towards developing an Apache-licensed, open-source Proof of Concept (PoC) to showcase the salient features of this approach. The project encompasses:
 
-Adapting the Rust Linkerd2-proxy to create a Zero Trust Interface for enforcing network boundaries and specific HTTP query rules.
-Implementing a basic website with simplified page fingerprinting rules.
-Establishing a rules engine to monitor environmental risk over time.
-Generating AI training datasets based on risk environment.
-Implementing data scanning rules using the ACSC ISM as the standard reference for risks within the environment.
-Exporting internal threat rules.
-Enabling queries through the OpenAI API to monitor the internal system risk environment, calibrate basic rule settings, and provide recommendations on adjusting external risk settings.
+1. Adapting the Rust Linkerd2-proxy[[1]](https://github.com/linkerd/linkerd2-proxy/tree/main/linkerd2-proxy) to create a Zero Trust Interface for enforcing network boundaries and specific HTTP query rules.
+1. Implementing a basic website with simplified page fingerprinting rules.
+1. Establishing a rules engine to monitor environmental risk over time.
+1. Generating AI training datasets based on risk environment.
+1. Implementing data scanning rules using the ACSC ISM [[2]](https://www.cyber.gov.au/sites/default/files/2023-03/Information%20Security%20Manual%20-%20%28March%202023%29.pdf) as the standard reference for risks within the environment.
+1. Exporting internal threat rules.
+1. Enabling queries through the OpenAI API to monitor the internal system risk environment, calibrate basic rule settings, and provide recommendations on adjusting external risk settings.
+
 The PoC system will illustrate how this approach can be seamlessly incorporated into any system to establish a scalable shared AI Model.
 
 # Collaborative Assistance:
