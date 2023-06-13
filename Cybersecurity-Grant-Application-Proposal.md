@@ -1,0 +1,33 @@
+# Introduction
+
+The digital landscape is constantly evolving, making cybersecurity an ongoing concern for both private and public sector organizations. The reality is, cybersecurity threats are not just mere headlines but are ever-present, compelling defenders to stay ahead of the curve. With the advent of Artificial Intelligence (AI), there lies an urgent need for bolstering cybersecurity capabilities to match the rapid pace of AI development. The pivotal query is not 'if' we should leverage AI for this purpose, but 'how' to optimize it for maximum protection.
+
+One plausible method includes utilizing AI to establish a shared threat intelligence model. This model could accumulate data from various platforms, producing real-time datasets for fine-tuning risk models. As opposed to existing methodologies requiring extensive threat databases and dedicated fraud teams, this AI-driven solution necessitates only the trained model and a significantly smaller team. Despite the evident advantages, such a model offers little insight into protective strategies against threats.
+
+On the contrary, risk-averse entities like the US Department of Defense are swiftly implementing hardened containers and the notion of a continued Authority to Operate (cATO), based on multiple security standards (e.g., NIST RFM SP 800-53). Shared AI models can considerably simplify the integration of these technologies into governments and enterprises. However, while this approach represents best practice, it doesn't adequately shed light on the threat environment, nor does it aid those with less mature cybersecurity postures. Sharing best practices or threats can become particularly challenging when dealing with classified or sensitive data.
+
+This proposal recommends a middle-ground approach—extending the concept of Zero Trust networks to include safety/security models derived from live systems. These models would serve as training data for creating a shared AI model, providing a real-time view of the cyber threat landscape and assessing actual system security postures. While offering detailed visibility of system specifics and security environments, this approach ensures the concealment of different environments' unique elements.
+
+Cyber Defenders could regularly import the shared AI model to adjust risk detection and posture setting, which would be controllable via a chat query interface.
+
+# Grant Funding Application:
+The grant funding will be allocated towards developing an Apache-licensed, open-source Proof of Concept (PoC) to showcase the salient features of this approach. The project encompasses:
+
+Adapting the Rust Linkerd2-proxy to create a Zero Trust Interface for enforcing network boundaries and specific HTTP query rules.
+Implementing a basic website with simplified page fingerprinting rules.
+Establishing a rules engine to monitor environmental risk over time.
+Generating AI training datasets based on risk environment.
+Implementing data scanning rules using the ACSC ISM as the standard reference for risks within the environment.
+Exporting internal threat rules.
+Enabling queries through the OpenAI API to monitor the internal system risk environment, calibrate basic rule settings, and provide recommendations on adjusting external risk settings.
+The PoC system will illustrate how this approach can be seamlessly incorporated into any system to establish a scalable shared AI Model.
+
+# Collaborative Assistance:
+Despite its relatively narrow scope, the proposed PoC is a technically complex undertaking. Depending on other applicants, I would greatly appreciate introductions and potential collaboration opportunities with fellow defenders.
+
+Through the shared vision of a secure AI-driven future, I am confident that this project, backed by the Cybersecurity Grant Program, will significantly contribute to enhancing defensive cybersecurity technologies.
+
+Thank you for considering my proposal. I look forward to the opportunity to work collectively towards a safer cyber future.
+
+Best Regards,
+Philip Haynes
