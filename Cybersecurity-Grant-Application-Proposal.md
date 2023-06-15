@@ -1,11 +1,10 @@
-
 # Operationalizing ZT2 and Shared AI: Democratizing Cybersecurity for Universal Protection
 
-****BLUF****: Zero Trust^2 (ZT2) amplifies traditional Zero Trust cybersecurity by integrating safety components. This model leverages data from Zero Trust boundaries, contributing to shared AI safety and security models pertinent to specific safety groups. The AI chat interface at the ZT2 network control plane provides the ability to query the overall safety and security risk environments and set a tailored risk posture. The pilot application aims to generate shared AI ZT2 models across the internet, specifically focusing on citizen-corporate web system interfaces, with potential expansion into data centers.
+****BLUF****: Zero Trust^2 (ZT2) amplifies traditional Zero Trust cybersecurity by adding the concept of safety models. This approach leverages data collected from Zero Trust boundaries, contributing to shared AI safety and security models pertinent to specific safety groups. The AI chat interface at the ZT2 network control plane provides the ability to query the overall safety and security risk environments and set a tailored risk posture. The pilot application aims to generate shared AI ZT2 models across the internet, specifically focusing on citizen-corporate web system interfaces, with potential expansion into data centers.
 
 Compared to traditional security strategies, such as shared intelligence databases, shared AI ZT2 models avoid the necessity for global scale datasets, thus mitigating privacy concerns and high maintenance costs of large data centers. Importantly, this approach extends high-end cyber protection to ordinary citizens, often overlooked in existing approaches.
 
-**Research Inquiry and Funding Proposal**: The investigator has an extensive background in processing large-scale economic statistical datasets to derive crucial cybersecurity outcomes (e.g., processing data from 10% of global mobile phones daily for a quarter). 
+**Research Inquiry and Funding Proposal**: The investigator has an extensive background in the economic statistical processing of global-scale datasets to derive crucial cybersecurity outcomes (e.g., processing data from 10% of global mobile phones daily for a quarter). 
 
 **Key research question:** How can we economically scale global AI models to inform the development of sustainable business models and effective scale-up strategies? 
 Grant support is sought to advance this research.
