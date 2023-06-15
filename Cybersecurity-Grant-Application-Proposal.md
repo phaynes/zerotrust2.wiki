@@ -5,7 +5,10 @@
 
 Compared to traditional security strategies, such as shared intelligence databases, shared AI ZT2 models avoid the necessity for global scale datasets, thus mitigating privacy concerns and high maintenance costs of large data centers. Importantly, this approach extends high-end cyber protection to ordinary citizens, often overlooked in existing approaches.
 
-**Research Inquiry and Funding Proposal**: The investigator has an extensive background in processing large-scale economic statistical datasets to derive crucial cybersecurity outcomes (e.g., processing data from 10% of global mobile phones daily for a quarter). **Key research question:** How can we economically scale global AI models to inform the development of sustainable business models and effective scale-up strategies? Grant support is sought to advance this research.
+**Research Inquiry and Funding Proposal**: The investigator has an extensive background in processing large-scale economic statistical datasets to derive crucial cybersecurity outcomes (e.g., processing data from 10% of global mobile phones daily for a quarter). 
+
+**Key research question:** How can we economically scale global AI models to inform the development of sustainable business models and effective scale-up strategies? 
+Grant support is sought to advance this research.
 
 
 The digital landscape is constantly evolving, making cybersecurity an ongoing concern for both private and public sector organizations. The reality is, cybersecurity threats are not just mere headlines but are ever-present, compelling defenders to stay ahead of the curve. With the advent of Artificial Intelligence (AI), there lies an urgent need for bolstering cybersecurity capabilities to match the rapid pace of AI development. The pivotal query is not 'if' we should leverage AI for this purpose, but 'how' to optimize it for maximum protection.
