@@ -1,13 +1,10 @@
-# Zero Trust<sup>2</sup> and Shared AI for Universal Cybersecurity
+# Zero Trust<sup>2</sup> and Shared AI: Pioneering Universal Cybersecurity
 
-****BLUF****: Zero Trust<sup>2</sup> (ZT<sup>2</sup>) amplifies traditional Zero Trust cybersecurity by adding the concept of safety models. This approach leverages data collected from Zero Trust boundaries, contributing to shared AI safety and security models pertinent to specific safety groups. An AI chat interface at the ZT<sup>2</sup> network control plane provides the ability to query the overall safety and security risk environments and set a tailored risk posture. The pilot application aims to generate shared AI ZT<sup>2</sup> models across the internet, specifically focusing on citizen-corporate web system interfaces, with potential expansion into data centers.
+****Bottom Line Up Front (BLUF)****: Zero Trust<sup>2</sup> (ZT<sup>2</sup>) revolutionizes traditional Zero Trust cybersecurity, introducing the concept of safety models. This novel approach utilizes data harvested from Zero Trust boundaries, feeding it into shared AI safety and security models relevant to specific safety groups. A user-friendly AI chat interface allows querying of the overarching safety and security risk environments at the ZT<sup>2</sup> network control plane, enabling the setting of custom risk and safety postures. The initial application intends to foster shared AI ZT<sup>2</sup> models across the internet, prioritizing the interfaces between ordinary citizens and commercial web systems, with a vision for future expansion into data centers.
 
-Compared to traditional security strategies, such as shared intelligence databases, shared AI ZT<sup>2</sup> models avoid the necessity for global scale datasets, thus mitigating privacy concerns and high maintenance costs of large data centers. Importantly, this approach extends high-end cyber protection to ordinary citizens, often overlooked in existing approaches.
+Compared to established security strategies like shared intelligence databases, shared AI ZT<sup>2</sup> models bypass the need for managing global-scale datasets, significantly reducing privacy issues and the operational costs of multiple global data centers. Crucially, this approach democratises high-end cyber protection, extending it to ordinary citizens — an area often under-served in conventional methods.
 
-**Research Inquiry and Funding Proposal**: The investigator has an extensive background in the economic statistical processing of global-scale datasets to derive crucial cybersecurity outcomes (e.g., processing data from 10% of global mobile phones daily for a quarter). 
-
-**Key research question:** How can we economically scale global AI models to inform the development of sustainable business models and effective scale-up strategies? 
-Grant support is sought to advance this research.
+**Research Question and Funding Proposal**: The principal investigator possesses extensive expertise in economically processing global-scale data sets for vital cybersecurity outcomes (e.g., analyzing data from 10% of the global mobile phone population daily over a three-month period). A significant research question emerges: How can we economically scale global AI models to foster sustainable business models and robust scale-up strategies? This proposal seeks grant support to unravel this question.
 
 # Introduction and Problem Statement
 In today's digital world, where the Internet blurs physical boundaries, maintaining a secure and safe environment has become a daunting task. The traditional approach of Zero Trust Architectures - while secure - is equivalent to having a robust fence that protects, but does not provide insight about the safety on the other side. Current solutions, be it a tech-savvy teenager protecting the family network or large-scale shared intelligence databases, have their limitations and pose potential risks to privacy. That's why we need to redefine the landscape.
@@ -19,7 +16,7 @@ This shared model approach fundamentally empowers defenders by providing them th
 
 With the development of an initial operating system, we aim to understand the underlying cost structures of shared AI models, thereby informing the creation of economically viable and sustainable systems for bolstering cybersecurity capabilities. Ultimately, the objectives of this project not only correspond with, but actively seek to further, the goals of the OpenAI initiative.
 
-# Practicality and Impact:
+# Practicality and Impact
 Our project seeks to revolutionize the cybersecurity paradigm by amalgamating available and user-friendly security technologies to provide defenders with a unique methodology for assessing, monitoring, and enhancing internet safety. This innovative approach empowers defenders to align their security postures with the evolving global risk environment while integrating valuable insights from an expanded defensive community.
 Our project carries distinct advantages over conventional methods:
 1.	**Cost-Effectiveness**: Our streamlined system significantly reduces the cost base associated with maintaining global datasets and large data centers, by leveraging shared AI technology that is inherently less resource-intensive.
@@ -36,7 +33,7 @@ Companies addressing only a fraction of the capabilities of our proposed system 
 2.	How can we streamline the cost structures of shared AI models to create an economically sustainable solution?
 
 # Scope
-Our initial focus will be on building an HTTP(S) ZT<sup>2</sup> gateway for families and web properties. We'll be laser-focused on creating a secure and sustainable proof-of-concept before expanding our coverage to mobile devices, additional protocols, and internal data collection.
+Initial focus will be on building an HTTP{S} ZT<sup>2</sup> gateway for families and web properties. We'll be laser-focused on creating a secure and sustainable proof-of-concept before expanding coverage to mobile devices, additional protocols, and internal network data collection mechanisms.
 
 # Use of Funds
 Grant investment will primarily used for cloud computing and model training costs. Some allocation may also be made towards licensing commercial page fingerprinting technology if required.
@@ -46,7 +43,7 @@ Grant investment will primarily used for cloud computing and model training cost
 2.	Adapt the AI ZT<sup>2</sup> for seamless use within home and diverse data centre environments. (1 month)
 3.	Kickstart development of a cutting-edge Rust webasm page fingerprinting system. (2-3 months)
 4.	Pilot the ZT<sup>2</sup> gateway on select "friendly" web properties and family environments to gather real-time data and establish initial training sets.
-5.	Spearhead AI model training and tuning experiments to deliver a Minimum Viable Product (MVP) for querying risk models.
-6.	Seamlessly integrate built AI models into AI queries as a live demonstration of setting a risk posture.
-7.	Develop comprehensive cost models, compelling business cases, and a robust market approach for a larger extended trial once a full PoC lifecycle is validated.
+5.	Run AI model training and tuning experiments to deliver a Minimum Viable Product (MVP) for querying risk models.
+6.	Integrate built AI models into AI queries as a live demonstration of setting a risk posture.
+7.	Develop comprehensive cost models, business cases, and a robust market approach for a larger extended trial once a full PoC lifecycle is validated.
 
