@@ -1,4 +1,4 @@
-# Operationalizing ZT2 and Shared AI: Democratizing Cybersecurity for Universal Protection
+# Operationalising ZT2 and Shared AI: Universal Advanced Cybersecurity
 
 ****BLUF****: Zero Trust^2 (ZT2) amplifies traditional Zero Trust cybersecurity by adding the concept of safety models. This approach leverages data collected from Zero Trust boundaries, contributing to shared AI safety and security models pertinent to specific safety groups. The AI chat interface at the ZT2 network control plane provides the ability to query the overall safety and security risk environments and set a tailored risk posture. The pilot application aims to generate shared AI ZT2 models across the internet, specifically focusing on citizen-corporate web system interfaces, with potential expansion into data centers.
 
