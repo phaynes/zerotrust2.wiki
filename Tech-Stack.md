@@ -45,15 +45,17 @@ https://www.cyber.gov.au/ism/oscal/v2023.06.29
 
 
 # Cloud
-AWS
-Digital Ocean 
-https://www.vultr.com/pricing/#direct-connect
-
-https://opennebula.io
+* AWS
+* Digital Ocean 
+* https://www.vultr.com/
+* https://opennebula.io
 
 # Languages 
-https://docs.python.org/3/installing/index.html#
-Rust
+* https://docs.python.org/3/installing/index.html#
+* Rust
+* Javascript
+* Java / Go if I must
+
 
 # OS
 Currently using RHEL - DevSecOps initiative 
