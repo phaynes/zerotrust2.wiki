@@ -1,31 +1,29 @@
 # OpenAI
-https://platform.openai.com/docs/guides/fine-tuning/example-notebooks
-https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/zilliz/Getting_started_with_Zilliz_and_OpenAI.ipynb
-https://huggingface.co/tasks/question-answering
+1. https://platform.openai.com/docs/guides/fine-tuning/example-notebooks
+1. https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/zilliz/Getting_started_with_Zilliz_and_OpenAI.ipynb
+1. https://huggingface.co/tasks/question-answering
 
 # llamaindex 
-https://gpt-index.readthedocs.io/en/latest/
-https://huggingface.co/llamaindex
-AutoGPT
+1. https://gpt-index.readthedocs.io/en/latest/
+1. https://huggingface.co/llamaindex
+1. AutoGPT
 
 # Edge - Fastly _+ CloudFlare
-https://manage.fastly.com/resources/config-stores
+1. https://manage.fastly.com/resources/config-stores
 
 # Graph / KV Database
-Aerospike
-https://aerospike.com/products/graph-database/
-
+1. Aerospike
+1. https://aerospike.com/products/graph-database/
 
 # Vector Database
 
 The AI tools require vector databases. 
-https://zilliz.com/product/open-source-vector-database
-https://milvus.io/
-https://github.com/zilliztech/milvus_cli
-https://github.com/orgs/zilliztech/repositories
+1. https://zilliz.com/product/open-source-vector-database
+1. https://milvus.io/
+1. https://github.com/zilliztech/milvus_cli
+1. https://github.com/orgs/zilliztech/repositories
 
 Why - most scalable. 
-
 
 # Distributed Messaging
 
@@ -33,16 +31,14 @@ https://pulsar.apache.org
 I am not sure what the AI tools have for this.
 
 # GPU Cyber
-https://www.nvidia.com/en-au/industries/cybersecurity/
-https://developer.nvidia.com/morpheus-cybersecurity
-https://github.com/nv-morpheus/morpheus-visualizations/tree/branch-23.07/DFP
-https://www.nvidia.com/en-us/launchpad/ai/digital-fingerprinting-to-detect-cyber-threats/
+* https://www.nvidia.com/en-au/industries/cybersecurity/
+* https://developer.nvidia.com/morpheus-cybersecurity
+* https://github.com/nv-morpheus/morpheus-visualizations/tree/branch-23.07/DFP
+* https://www.nvidia.com/en-us/launchpad/ai/digital-fingerprinting-to-detect-cyber-threats/
 
 # Compliance
-OSCAL: https://pages.nist.gov/OSCAL/
-https://www.cyber.gov.au/resources-business-and-government/essential-cyber-security/ism/oscal
-https://www.cyber.gov.au/ism/oscal/v2023.06.29
-
+1. OSCAL: https://pages.nist.gov/OSCAL/
+1. ISM - OSCAL format https://www.cyber.gov.au/ism/oscal/v2023.06.29
 
 # Cloud
 * AWS
