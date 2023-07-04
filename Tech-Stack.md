@@ -49,6 +49,8 @@ Why - most scalable.
 https://pulsar.apache.org
 I am not sure what the AI tools have for this.
 
+* https://pushpin.org/ - Keep the sockets open.
+
 # GPU Cyber
 * https://www.nvidia.com/en-au/industries/cybersecurity/
 * https://developer.nvidia.com/morpheus-cybersecurity
