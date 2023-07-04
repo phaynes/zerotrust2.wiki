@@ -3,6 +3,8 @@
 1. https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/zilliz/Getting_started_with_Zilliz_and_OpenAI.ipynb
 1. https://huggingface.co/tasks/question-answering
 
+https://gpt4all.io/index.html
+
 # Proxy technology
 Linkerd2-proxy
 
@@ -43,6 +45,9 @@ The AI tools require vector databases.
 1. https://github.com/orgs/zilliztech/repositories
 
 Why - most scalable. 
+
+
+https://atlas.nomic.ai
 
 # Distributed Messaging
 
