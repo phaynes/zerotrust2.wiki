@@ -34,7 +34,6 @@ Linkerd2-proxy
 # Graph Visualisation - 
 * https://cambridge-intelligence.com/pricing/
 
-
 # Vector Database
 
 The AI tools require vector databases. 
@@ -62,7 +61,7 @@ I am not sure what the AI tools have for this.
 
 # Cloud
 * AWS
-# Far Gate - containers https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html
+* Far Gate - containers https://docs.aws.amazon.com/AmazonECS/latest/developerguide/Welcome.html
 * Digital Ocean 
 * https://www.vultr.com/
 * https://opennebula.io
@@ -73,12 +72,9 @@ I am not sure what the AI tools have for this.
 * Javascript
 * Java / Go if I must
 
-
 # OS
-Currently using RHEL - DevSecOps initiative 
-https://rockylinux.org/ is the future. 
+* Currently using RHEL - DevSecOps initiative 
+* https://rockylinux.org/ is the future. 
 
 # Shell
 https://www.nushell.sh/
-
-
