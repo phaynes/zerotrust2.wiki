@@ -1,7 +1,20 @@
+# Editing - Doc
+
+Observable https://observablehq.com/@virtualnation-ws
+
+https://observablehq.com/@observablehq/mermaid
+[GraphViz](https://graphviz.org/gallery/)
+
+http://mermaid.js.org/intro/
+
+
+
 # OpenAI
 1. https://platform.openai.com/docs/guides/fine-tuning/example-notebooks
 1. https://github.com/openai/openai-cookbook/blob/main/examples/vector_databases/zilliz/Getting_started_with_Zilliz_and_OpenAI.ipynb
 1. https://huggingface.co/tasks/question-answering
+https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/
+
 
 https://gpt4all.io/index.html
 
@@ -35,6 +48,7 @@ Linkerd2-proxy
 
 # Graph Visualisation - 
 * https://cambridge-intelligence.com/pricing/
+
 
 # Vector Database
 
